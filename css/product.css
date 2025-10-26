@@ -1,0 +1,111 @@
+body {
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    display: grid; 
+    grid-template-rows: auto 1fr auto;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    width: 80%;
+    margin-left: 10%;
+}
+
+header {
+    background-color: #000000;
+}
+
+.left-section {
+    color: #fff;
+    padding-bottom: 1rem;
+}
+
+.left-section i {
+    color: #fff;
+    font-size: 1.5rem;
+}
+
+.sign-in, .register {
+    background-color: var(--footer);
+    color: #fff;
+}
+
+.sign-in:hover, .register:hover {
+    scale: 0.95;
+}
+
+.cart {
+    transition: 0.2s ease;
+}
+
+.cart:hover {
+    scale: 0.95;
+}
+
+.main-card {
+    text-align: center;
+    margin-inline: auto;
+    background-color: #fff;
+    max-width: 725px;
+    box-shadow: 0 5px 10px rgba(1, 1, 1, 15%);
+    transition: 0.5s ease;
+    border-radius: 0.4rem;
+}
+
+.main-card:hover {
+    transform: scale(1.05);
+    opacity: 95%;
+}
+
+.main-card img {
+    width: 45%;
+    border-radius: 0.4rem 0 0 0.4rem;
+}
+
+.right-section-main .price {
+    font-size: 1.4rem;
+}
+
+
+.head {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px 20px 20px;
+}
+
+.product-content {
+    font-size: 16px;
+    margin: 20px;
+    text-align: left;
+    line-height: 1.44rem;
+}
+
+.right-section-main button {
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.right-section-main button i {
+    margin-right: 3px;
+}
+
+@media (width < 600px){
+    .main-card {
+        flex-direction: column;
+    }
+
+    .head {
+        margin-top: 30px;
+    }
+
+    .product-content {
+        margin: 10px 20px;
+    }
+
+    .main-card button{
+        margin-bottom: 10px;
+    } 
+
+}
